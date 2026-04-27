@@ -1,0 +1,649 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Quiz\u0027s\\TrailA\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|d:\\quiz\u0027s\\traila\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|solutionrelative:models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|d:\\quiz\u0027s\\traila\\models\\ride.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|solutionrelative:models\\ride.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|d:\\quiz\u0027s\\traila\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|d:\\quiz\u0027s\\traila\\models\\vehicletype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|solutionrelative:models\\vehicletype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|d:\\quiz\u0027s\\traila\\repo\\implmintaion\\ridrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|solutionrelative:repo\\implmintaion\\ridrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|d:\\quiz\u0027s\\traila\\controllers\\ridecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|solutionrelative:controllers\\ridecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|d:\\quiz\u0027s\\traila\\views\\ride\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|solutionrelative:views\\ride\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Uber/True/SqlTable/dbo.RideS.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|d:\\quiz\u0027s\\traila\\repo\\interfac\\iride.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|solutionrelative:repo\\interfac\\iride.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|d:\\quiz\u0027s\\traila\\repo\\interfac\\ivehicletype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|solutionrelative:repo\\interfac\\ivehicletype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Quiz\u0027s\\TrailA\\Migrations\\20260427112211_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260427112211_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|d:\\quiz\u0027s\\traila\\vm\\ridevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|solutionrelative:vm\\ridevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|d:\\quiz\u0027s\\traila\\repo\\implmintaion\\vehicletyperepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|solutionrelative:repo\\implmintaion\\vehicletyperepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|d:\\quiz\u0027s\\traila\\views\\ride\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|solutionrelative:views\\ride\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Quiz\u0027s\\TrailA\\Migrations\\20260427094545_ss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260427094545_ss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|d:\\quiz\u0027s\\traila\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|d:\\quiz\u0027s\\traila\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|solutionrelative:views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|d:\\quiz\u0027s\\traila\\repo\\implmintaion\\userrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|solutionrelative:repo\\implmintaion\\userrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|d:\\quiz\u0027s\\traila\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|d:\\quiz\u0027s\\traila\\repo\\interfac\\iuserr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|solutionrelative:repo\\interfac\\iuserr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|d:\\quiz\u0027s\\traila\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|d:\\quiz\u0027s\\traila\\vm\\vehicletypevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|solutionrelative:vm\\vehicletypevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|d:\\quiz\u0027s\\traila\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|d:\\quiz\u0027s\\traila\\repo\\implmintaion\\driverrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|solutionrelative:repo\\implmintaion\\driverrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|d:\\quiz\u0027s\\traila\\repo\\interfac\\idriver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|solutionrelative:repo\\interfac\\idriver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|d:\\quiz\u0027s\\traila\\controllers\\drivercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|solutionrelative:controllers\\drivercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|d:\\quiz\u0027s\\traila\\controllers\\vehicletypescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|solutionrelative:controllers\\vehicletypescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|d:\\quiz\u0027s\\traila\\views\\vehicletypes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|solutionrelative:views\\vehicletypes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|d:\\quiz\u0027s\\traila\\views\\vehicletypes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|solutionrelative:views\\vehicletypes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|d:\\quiz\u0027s\\traila\\views\\driver\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|solutionrelative:views\\driver\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|d:\\quiz\u0027s\\traila\\views\\driver\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|solutionrelative:views\\driver\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|d:\\quiz\u0027s\\traila\\vm\\drivervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|solutionrelative:vm\\drivervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|d:\\quiz\u0027s\\traila\\views\\user\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|solutionrelative:views\\user\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|d:\\quiz\u0027s\\traila\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|d:\\quiz\u0027s\\traila\\views\\user\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|solutionrelative:views\\user\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|d:\\quiz\u0027s\\traila\\views\\user\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|solutionrelative:views\\user\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|d:\\quiz\u0027s\\traila\\views\\user\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E814B72B-3EF1-44CE-9223-E348A04D480B}|TrailA.csproj|solutionrelative:views\\user\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Quiz\u0027s\\TrailA\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Models\\AppDbContext.cs",
+              "ToolTip": "D:\\Quiz\u0027s\\TrailA\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "Models\\AppDbContext.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAmwCgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T11:45:27.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Quiz\u0027s\\TrailA\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "D:\\Quiz\u0027s\\TrailA\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowBQAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T11:44:52.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "VehicleType.cs",
+              "DocumentMoniker": "D:\\Quiz\u0027s\\TrailA\\Models\\VehicleType.cs",
+              "RelativeDocumentMoniker": "Models\\VehicleType.cs",
+              "ToolTip": "D:\\Quiz\u0027s\\TrailA\\Models\\VehicleType.cs",
+              "RelativeToolTip": "Models\\VehicleType.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T11:44:43.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "dbo.RideS [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Uber/True/SqlTable/dbo.RideS.sql",
+              "ToolTip": "dbo.RideS [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-04-27T11:37:29.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20260427112211_init.cs",
+              "DocumentMoniker": "D:\\Quiz\u0027s\\TrailA\\Migrations\\20260427112211_init.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260427112211_init.cs",
+              "ToolTip": "D:\\Quiz\u0027s\\TrailA\\Migrations\\20260427112211_init.cs",
+              "RelativeToolTip": "Migrations\\20260427112211_init.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAgwFsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T11:22:11.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\Quiz\u0027s\\TrailA\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "D:\\Quiz\u0027s\\TrailA\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-27T10:05:25.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Quiz\u0027s\\TrailA\\Views\\Ride\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Ride\\Create.cshtml",
+              "ToolTip": "D:\\Quiz\u0027s\\TrailA\\Views\\Ride\\Create.cshtml",
+              "RelativeToolTip": "Views\\Ride\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T09:47:55.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20260427094545_ss.cs",
+              "DocumentMoniker": "D:\\Quiz\u0027s\\TrailA\\Migrations\\20260427094545_ss.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260427094545_ss.cs",
+              "ToolTip": "D:\\Quiz\u0027s\\TrailA\\Migrations\\20260427094545_ss.cs",
+              "RelativeToolTip": "Migrations\\20260427094545_ss.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T09:45:45.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Quiz\u0027s\\TrailA\\Views\\Ride\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Ride\\Index.cshtml",
+              "ToolTip": "D:\\Quiz\u0027s\\TrailA\\Views\\Ride\\Index.cshtml",
+              "RelativeToolTip": "Views\\Ride\\Index.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T09:34:38.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RideController.cs",
+              "DocumentMoniker": "D:\\Quiz\u0027s\\TrailA\\Controllers\\RideController.cs",
+              "RelativeDocumentMoniker": "Controllers\\RideController.cs",
+              "ToolTip": "D:\\Quiz\u0027s\\TrailA\\Controllers\\RideController.cs",
+              "RelativeToolTip": "Controllers\\RideController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAA0wEQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T09:26:54.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Quiz\u0027s\\TrailA\\Views\\VehicleTypes\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\VehicleTypes\\Create.cshtml",
+              "ToolTip": "D:\\Quiz\u0027s\\TrailA\\Views\\VehicleTypes\\Create.cshtml",
+              "RelativeToolTip": "Views\\VehicleTypes\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T09:19:19.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Quiz\u0027s\\TrailA\\Views\\VehicleTypes\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\VehicleTypes\\Index.cshtml",
+              "ToolTip": "D:\\Quiz\u0027s\\TrailA\\Views\\VehicleTypes\\Index.cshtml",
+              "RelativeToolTip": "Views\\VehicleTypes\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T09:16:39.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "VehicleTypesController.cs",
+              "DocumentMoniker": "D:\\Quiz\u0027s\\TrailA\\Controllers\\VehicleTypesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\VehicleTypesController.cs",
+              "ToolTip": "D:\\Quiz\u0027s\\TrailA\\Controllers\\VehicleTypesController.cs",
+              "RelativeToolTip": "Controllers\\VehicleTypesController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAIwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T08:43:30.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Quiz\u0027s\\TrailA\\Views\\Driver\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Driver\\Create.cshtml",
+              "ToolTip": "D:\\Quiz\u0027s\\TrailA\\Views\\Driver\\Create.cshtml",
+              "RelativeToolTip": "Views\\Driver\\Create.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABkAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T08:30:24.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Quiz\u0027s\\TrailA\\Views\\Driver\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Driver\\Index.cshtml",
+              "ToolTip": "D:\\Quiz\u0027s\\TrailA\\Views\\Driver\\Index.cshtml",
+              "RelativeToolTip": "Views\\Driver\\Index.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T08:29:55.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DriverController.cs",
+              "DocumentMoniker": "D:\\Quiz\u0027s\\TrailA\\Controllers\\DriverController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DriverController.cs",
+              "ToolTip": "D:\\Quiz\u0027s\\TrailA\\Controllers\\DriverController.cs",
+              "RelativeToolTip": "Controllers\\DriverController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwD4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T08:07:19.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Quiz\u0027s\\TrailA\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "D:\\Quiz\u0027s\\TrailA\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T08:04:52.072Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Quiz\u0027s\\TrailA\\Views\\User\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\User\\Delete.cshtml",
+              "ToolTip": "D:\\Quiz\u0027s\\TrailA\\Views\\User\\Delete.cshtml",
+              "RelativeToolTip": "Views\\User\\Delete.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAC0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T07:57:52.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Quiz\u0027s\\TrailA\\Views\\User\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\User\\Edit.cshtml",
+              "ToolTip": "D:\\Quiz\u0027s\\TrailA\\Views\\User\\Edit.cshtml",
+              "RelativeToolTip": "Views\\User\\Edit.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T07:35:44.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Quiz\u0027s\\TrailA\\Views\\User\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\User\\Create.cshtml",
+              "ToolTip": "D:\\Quiz\u0027s\\TrailA\\Views\\User\\Create.cshtml",
+              "RelativeToolTip": "Views\\User\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T07:34:59.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Quiz\u0027s\\TrailA\\Views\\User\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\User\\Details.cshtml",
+              "ToolTip": "D:\\Quiz\u0027s\\TrailA\\Views\\User\\Details.cshtml",
+              "RelativeToolTip": "Views\\User\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T07:34:19.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Quiz\u0027s\\TrailA\\Views\\User\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\User\\Index.cshtml",
+              "ToolTip": "D:\\Quiz\u0027s\\TrailA\\Views\\User\\Index.cshtml",
+              "RelativeToolTip": "Views\\User\\Index.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T07:33:34.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\Quiz\u0027s\\TrailA\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "D:\\Quiz\u0027s\\TrailA\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAADwvxQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T07:21:06.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Ride.cs",
+              "DocumentMoniker": "D:\\Quiz\u0027s\\TrailA\\Models\\Ride.cs",
+              "RelativeDocumentMoniker": "Models\\Ride.cs",
+              "ToolTip": "D:\\Quiz\u0027s\\TrailA\\Models\\Ride.cs",
+              "RelativeToolTip": "Models\\Ride.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T07:04:12.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RideVM.cs",
+              "DocumentMoniker": "D:\\Quiz\u0027s\\TrailA\\VM\\RideVM.cs",
+              "RelativeDocumentMoniker": "VM\\RideVM.cs",
+              "ToolTip": "D:\\Quiz\u0027s\\TrailA\\VM\\RideVM.cs",
+              "RelativeToolTip": "VM\\RideVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T07:04:06.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "VehicleTypeVM.cs",
+              "DocumentMoniker": "D:\\Quiz\u0027s\\TrailA\\VM\\VehicleTypeVM.cs",
+              "RelativeDocumentMoniker": "VM\\VehicleTypeVM.cs",
+              "ToolTip": "D:\\Quiz\u0027s\\TrailA\\VM\\VehicleTypeVM.cs",
+              "RelativeToolTip": "VM\\VehicleTypeVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T07:02:19.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RidRepo.cs",
+              "DocumentMoniker": "D:\\Quiz\u0027s\\TrailA\\Repo\\Implmintaion\\RidRepo.cs",
+              "RelativeDocumentMoniker": "Repo\\Implmintaion\\RidRepo.cs",
+              "ToolTip": "D:\\Quiz\u0027s\\TrailA\\Repo\\Implmintaion\\RidRepo.cs",
+              "RelativeToolTip": "Repo\\Implmintaion\\RidRepo.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBEAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T06:56:04.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IRide.cs",
+              "DocumentMoniker": "D:\\Quiz\u0027s\\TrailA\\Repo\\INterfac\\IRide.cs",
+              "RelativeDocumentMoniker": "Repo\\INterfac\\IRide.cs",
+              "ToolTip": "D:\\Quiz\u0027s\\TrailA\\Repo\\INterfac\\IRide.cs",
+              "RelativeToolTip": "Repo\\INterfac\\IRide.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T06:55:19.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "VehicleTypeRepo.cs",
+              "DocumentMoniker": "D:\\Quiz\u0027s\\TrailA\\Repo\\Implmintaion\\VehicleTypeRepo.cs",
+              "RelativeDocumentMoniker": "Repo\\Implmintaion\\VehicleTypeRepo.cs",
+              "ToolTip": "D:\\Quiz\u0027s\\TrailA\\Repo\\Implmintaion\\VehicleTypeRepo.cs",
+              "RelativeToolTip": "Repo\\Implmintaion\\VehicleTypeRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T06:47:52.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IVehicleType.cs",
+              "DocumentMoniker": "D:\\Quiz\u0027s\\TrailA\\Repo\\INterfac\\IVehicleType.cs",
+              "RelativeDocumentMoniker": "Repo\\INterfac\\IVehicleType.cs",
+              "ToolTip": "D:\\Quiz\u0027s\\TrailA\\Repo\\INterfac\\IVehicleType.cs",
+              "RelativeToolTip": "Repo\\INterfac\\IVehicleType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T06:40:50.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Quiz\u0027s\\TrailA\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Quiz\u0027s\\TrailA\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAUwCUAAABzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T06:38:19.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "DriverVM.cs",
+              "DocumentMoniker": "D:\\Quiz\u0027s\\TrailA\\VM\\DriverVM.cs",
+              "RelativeDocumentMoniker": "VM\\DriverVM.cs",
+              "ToolTip": "D:\\Quiz\u0027s\\TrailA\\VM\\DriverVM.cs",
+              "RelativeToolTip": "VM\\DriverVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T06:31:35.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DriverRepo.cs",
+              "DocumentMoniker": "D:\\Quiz\u0027s\\TrailA\\Repo\\Implmintaion\\DriverRepo.cs",
+              "RelativeDocumentMoniker": "Repo\\Implmintaion\\DriverRepo.cs",
+              "ToolTip": "D:\\Quiz\u0027s\\TrailA\\Repo\\Implmintaion\\DriverRepo.cs",
+              "RelativeToolTip": "Repo\\Implmintaion\\DriverRepo.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA9wCAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T06:28:47.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IDriver.cs",
+              "DocumentMoniker": "D:\\Quiz\u0027s\\TrailA\\Repo\\INterfac\\IDriver.cs",
+              "RelativeDocumentMoniker": "Repo\\INterfac\\IDriver.cs",
+              "ToolTip": "D:\\Quiz\u0027s\\TrailA\\Repo\\INterfac\\IDriver.cs",
+              "RelativeToolTip": "Repo\\INterfac\\IDriver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T06:27:45.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UserRepo.cs",
+              "DocumentMoniker": "D:\\Quiz\u0027s\\TrailA\\Repo\\Implmintaion\\UserRepo.cs",
+              "RelativeDocumentMoniker": "Repo\\Implmintaion\\UserRepo.cs",
+              "ToolTip": "D:\\Quiz\u0027s\\TrailA\\Repo\\Implmintaion\\UserRepo.cs",
+              "RelativeToolTip": "Repo\\Implmintaion\\UserRepo.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAYwBoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T06:22:47.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IUserr.cs",
+              "DocumentMoniker": "D:\\Quiz\u0027s\\TrailA\\Repo\\INterfac\\IUserr.cs",
+              "RelativeDocumentMoniker": "Repo\\INterfac\\IUserr.cs",
+              "ToolTip": "D:\\Quiz\u0027s\\TrailA\\Repo\\INterfac\\IUserr.cs",
+              "RelativeToolTip": "Repo\\INterfac\\IUserr.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T06:20:37.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Quiz\u0027s\\TrailA\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Quiz\u0027s\\TrailA\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T06:18:42.78Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

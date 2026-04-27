@@ -1,0 +1,89 @@
+﻿@model TrailA.VM.RideVM
+
+@{
+    ViewData["Title"] = "Create";
+}
+
+<h1>Create</h1>
+
+<h4>Ride</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <div class="form-group">
+                <label asp-for="PickupLocation" class="control-label"></label>
+                <input asp-for="PickupLocation" class="form-control" />
+                <span asp-validation-for="PickupLocation" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="DropofLocation" class="control-label"></label>
+                <input asp-for="DropofLocation" class="form-control" />
+                <span asp-validation-for="DropofLocation" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="RideDateTime" class="control-label"></label>
+                <input asp-for="RideDateTime" class="form-control" />
+                <span asp-validation-for="RideDateTime" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Fare" class="control-label"></label>
+                <input asp-for="Fare" class="form-control" />
+                <span asp-validation-for="Fare" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Stuts" class="control-label"></label>
+                <select asp-for="Stuts" class="form-control" >
+                    <option value="Requested">Requested</option>
+                    <option value="Cancelled">Cancelled</option>
+                </select>
+                <span asp-validation-for="Stuts" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="DriverId" class="control-label"></label>
+                <select asp-for="DriverId" class="form-control">
+                    @foreach (var i in Model.Drivers.Where(s => s.Status == "Available" || s.Status == "available"))
+                    {
+                        <option value="@i.DriverId">@i.Name</option>
+                    }
+                </select>
+               
+            </div>
+          
+            
+            <div class="form-group">
+                <label asp-for="VehicleTypeId" class="control-label"></label>
+                <select asp-for="VehicleTypeId" class ="form-control" >
+                    @foreach(var i in Model.VehicleTypes)
+                    {
+                        <option value="@i.VehicleTypeId">@i.Name</option>
+                    }
+                </select>
+            </div>
+            <div class="form-group">
+                <label asp-for="UserId" class="control-label"></label>
+                <select asp-for="UserId" class ="form-control" >
+                    @foreach (var i in Model.Users.Where(s => s.Role == "Customer" || s.Role == "customer"))
+                    {
+                        <option value="@i.UserId">@i.Name</option>
+                        
+
+                    }
+                </select>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}
